@@ -1,0 +1,9 @@
+{
+  "id": "auto-weread-categorizer",
+  "name": "Auto Weread Categorizer",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "按书籍分类自动整理同步生成的阅读笔记",
+  "author": "Izon",
+  "isDesktopOnly": false
+}
