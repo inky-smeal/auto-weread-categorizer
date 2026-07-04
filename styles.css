@@ -1,0 +1,14 @@
+.categorizer-rule-block {
+    border: 1px solid var(--background-modifier-border);
+    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: 12px;
+    background: var(--background-secondary);
+}
+
+/* AI Settings */
+.weread-ai-prompt-textarea {
+    width: 100%;
+    min-height: 120px;
+    resize: vertical;
+}
